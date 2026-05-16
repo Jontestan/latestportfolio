@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>John Stanley Ivia | Portfolio</title>
+
+  <link rel="stylesheet" href="./assets/css/style.css"/>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+
+<body>
+
+<div class="loader" id="loader">
+  <div class="spinner"></div>
+  <p>Loading Portfolio...</p>
+</div>
+
+<div class="cursor"></div>
+
+<main class="container hidden">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar reveal">
+    <div class="profile-card">
+      <h1 class="typing"></h1>
+      <p class="subtitle">ICT Support Specialist & Software Developer</p>
+
+      <div class="contact-mini">
+        <p>📧 stanleyjohnivia@gmail.com</p>
+        <p>📞 0708405597</p>
+        <p>📍 Nairobi, Kenya</p>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MAIN -->
+  <section class="main">
+
+    <section class="hero reveal">
+      <h2>Computer Science Graduate</h2>
+      <p>
+        ICT Support & Software Developer building scalable systems, fixing production issues,
+        and developing modern web applications.
+      </p>
+    </section>
+
+    <section class="card reveal">
+      <h3>About</h3>
+      <p>
+        Computer Science graduate with ICT support + software development experience.
+        Skilled in troubleshooting, system maintenance, React, JavaScript, and databases.
+      </p>
+    </section>
+
+    <section class="card reveal">
+      <h3>Skills</h3>
+      <div class="tags">
+        <span>JavaScript</span>
+        <span>React</span>
+        <span>Java</span>
+        <span>C++</span>
+        <span>MySQL</span>
+        <span>Firebase</span>
+        <span>Linux</span>
+        <span>HTML</span>
+        <span>Networking</span>
+        <span>Python</span>
+      </div>
+    </section>
+
+    <!-- GITHUB PROJECTS (AUTO LOADED) -->
+    <section class="card reveal">
+      <h3>Live GitHub Projects</h3>
+      <div id="projects" class="projects"></div>
+    </section>
+
+    <!-- CONTACT FORM -->
+    <section class="card reveal">
+      <h3>Contact Me</h3>
+
+      <form id="contactForm">
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="email" id="email" placeholder="Your Email" required />
+        <textarea id="message" placeholder="Your Message" required></textarea>
+
+        <button type="submit" class="btn">Send Message</button>
+      </form>
+
+      <p id="status"></p>
+    </section>
+
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
